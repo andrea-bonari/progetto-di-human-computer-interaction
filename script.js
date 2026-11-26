@@ -1,0 +1,33 @@
+const consegne = [
+  { titolo: "Individuazione dei bisogni", descrizione: "Dominio, interviste a utenti target, estremi ed esperti, sondaggio.", file: "C1/presentazione-npcs-c1.pdf" },
+  { titolo: "Raffinamento e focus", descrizione: "Nuove interviste, brainstorming, personas e scenari.", file: "C2/presentazione-npcs-c2.pdf" },
+  { titolo: "Task, storyboard e primi prototipi", descrizione: "Value proposition, analisi dei task, storyboard.", file: "C3/presentazione-npcs-c3.pdf" },
+  { titolo: "[Titolo consegna 4]", descrizione: "[Descrizione consegna 4]" },
+  { titolo: "[Titolo consegna 5]", descrizione: "[Descrizione consegna 5]" },
+  { titolo: "[Titolo consegna 6]", descrizione: "[Descrizione consegna 6]" },
+];
+
+const list = document.getElementById("consegne-list");
+
+consegne.forEach((c, i) => {
+  const li = document.createElement("li");
+  li.className = c.file ? "consegna c-teal" : "consegna pending";
+
+  const azione = c.file
+    ? `<a class="btn" href="${c.file}" target="_blank" rel="noopener">Apri la presentazione</a>`
+    : `<span class="stato">In arrivo</span>`;
+
+  li.innerHTML = `
+    <div class="head">
+      <span class="num">${String(i + 1).padStart(2, "0")}</span>
+    </div>
+    <div class="body">
+      <h4>${c.titolo}</h4>
+      <p>${c.descrizione}</p>
+      ${azione}
+    </div>
+  `;
+  list.appendChild(li);
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
