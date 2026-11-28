@@ -82,13 +82,122 @@ nav a:hover { text-decoration: underline; }
 
 .hero-bottom {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 40px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
 }
 .lead { margin: 0; font-size: clamp(1.05rem, 1.4vw, 1.3rem); max-width: 50ch; }
 
+.cta {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--violet);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.cta:hover { background: var(--deep); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta.secondary {
+  background: transparent;
+  color: var(--violet);
+  box-shadow: inset 0 0 0 2px var(--violet);
+}
+.cta.secondary:hover { background: var(--violet); color: var(--white); }
+
+.doc-intro { padding: clamp(24px, 4vw, 56px) var(--pad) clamp(48px, 7vw, 88px); }
+.doc-intro h1 {
+  margin: 0 0 24px;
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.doc-intro .lead { margin-bottom: 32px; }
+
+.timeline {
+  --rail: 32px;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 880px;
+}
+.tl-cat, .tl-step {
+  position: relative;
+  padding: 0 0 56px calc(var(--rail) + clamp(20px, 4vw, 48px));
+}
+.tl-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 200px;
+  gap: clamp(24px, 5vw, 64px);
+  align-items: start;
+}
+.tl-step:last-child { padding-bottom: 0; }
+/* stacco prima di una nuova sezione */
+.tl-step:has(+ .tl-cat) { padding-bottom: 128px; }
+
+/* ogni pallino ha il centro a 16px dal bordo alto della sua voce */
+.tl-cat h2::before, .tl-step::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+/* sul titolo: centrato sulla prima riga dell'h2 (line-height 1.1) */
+.tl-cat h2::before {
+  top: calc(0.55em - 16px);
+  left: calc(var(--rail) / 2 - 16px);
+  width: 32px;
+  height: 32px;
+  background: var(--violet);
+  box-shadow: 0 0 0 6px var(--violet-bg);
+}
+.tl-step::before {
+  top: 8px;
+  left: calc(var(--rail) / 2 - 8px);
+  width: 16px;
+  height: 16px;
+  background: var(--white);
+  border: 3px solid var(--violet);
+}
+/* linea dal centro di questo pallino a quello della voce successiva */
+.tl-cat::after, .tl-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  bottom: -16px;
+  left: calc(var(--rail) / 2 - 1px);
+  width: 2px;
+  background: var(--violet-soft);
+}
+
+.tl-cat h2 { margin: 0 0 16px; font-size: clamp(2.2rem, 4.5vw, 3.4rem); }
+.tl-cat p:last-child {
+  margin: 0;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+.tl-step img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 20px rgba(43, 33, 69, 0.18)) drop-shadow(0 3px 6px rgba(43, 33, 69, 0.1));
+}
+.tl-text .step {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--violet);
+}
+.tl-text h3 { margin: 0 0 10px; font-size: clamp(1.3rem, 2vw, 1.6rem); line-height: 1.2; }
+.tl-text p { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 46ch; }
 
 .band { padding: clamp(64px, 9vw, 128px) var(--pad); }
 .band-title { margin: 0 0 40px; font-size: clamp(2rem, 4vw, 3.2rem); }
@@ -185,13 +294,13 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
   align-self: flex-start;
   padding: 10px 18px;
   border-radius: 999px;
-  background: var(--ink);
+  background: var(--violet);
   color: var(--white);
   font-weight: 700;
   font-size: 0.9rem;
   text-decoration: none;
 }
-.consegna .btn:hover { background: var(--c); }
+.consegna .btn:hover { background: var(--deep); }
 
 .consegna.pending { background: transparent; border: 2px dashed var(--rule); }
 .consegna.pending .head { background: transparent; color: #a3a8a6; }
@@ -240,6 +349,9 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
   nav a { font-size: 0.9rem; }
   .consegne, .team { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
+  .timeline { --rail: 24px; }
+  .tl-step { grid-template-columns: 1fr; }
+  .tl-step img { max-width: 220px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
