@@ -9,7 +9,7 @@ const consegne = [
 
 const list = document.getElementById("consegne-list");
 
-consegne.forEach((c, i) => {
+if (list) consegne.forEach((c, i) => {
   const li = document.createElement("li");
   li.className = c.file ? "consegna c-violet" : "consegna pending";
 
