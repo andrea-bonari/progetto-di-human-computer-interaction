@@ -11,7 +11,7 @@ const list = document.getElementById("consegne-list");
 
 consegne.forEach((c, i) => {
   const li = document.createElement("li");
-  li.className = c.file ? "consegna c-teal" : "consegna pending";
+  li.className = c.file ? "consegna c-violet" : "consegna pending";
 
   const azione = c.file
     ? `<a class="btn" href="${c.file}" target="_blank" rel="noopener">Apri la presentazione</a>`
