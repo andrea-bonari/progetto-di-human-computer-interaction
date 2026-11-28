@@ -42,9 +42,11 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   padding: 24px var(--pad);
 }
 .logo { font-weight: 800; font-size: 1.3rem; color: var(--ink); text-decoration: none; letter-spacing: -0.03em; }
-nav { display: flex; gap: 28px; }
+nav { display: flex; align-items: center; gap: 28px; }
 nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
-nav a:hover { text-decoration: underline; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
+nav .cta { color: var(--white); font-size: 0.9rem; }
+nav .cta:hover { text-decoration: none; }
 
 .hero {
   display: grid;
@@ -342,6 +344,8 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
   .consegne, .team { grid-template-columns: repeat(2, 1fr); }
   .hero { grid-template-columns: 1fr; min-height: 0; }
   .hero-mockup img { height: auto; width: min(260px, 70vw); }
+  .nav-section { display: none; }
+  .hero .cta-row { display: none; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
