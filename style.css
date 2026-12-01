@@ -41,7 +41,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   justify-content: space-between;
   padding: 24px var(--pad);
 }
-.logo { font-weight: 800; font-size: 1.3rem; color: var(--ink); text-decoration: none; letter-spacing: -0.03em; }
+.logo { font-weight: 800; font-size: 1.3rem; color: var(--ink); text-decoration: none; letter-spacing: -0.03em; display: inline-flex; align-items: center; gap: 6px; }
+.logo-mark { flex: none; }
 nav { display: flex; align-items: center; gap: 28px; }
 nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
 nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
@@ -380,6 +381,9 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
 }
 .site-footer .logo { color: var(--on-deep); }
 .site-footer p { margin: 0; font-size: 0.9rem; color: var(--on-deep-muted); }
+.site-footer { align-items: center; }
+.gh { display: flex; color: inherit; }
+.gh:hover { opacity: 0.7; }
 
 @media (max-width: 860px) {
   .dark, .feature, .progetto-head, .rows li { grid-template-columns: 1fr; }
@@ -397,6 +401,7 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
   body { font-size: 16px; }
   nav { gap: 16px; }
   nav a { font-size: 0.9rem; }
+  .nav-doc { display: none; }
   .consegne, .team { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
   .timeline { --rail: 24px; }
