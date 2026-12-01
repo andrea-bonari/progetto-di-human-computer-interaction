@@ -2,7 +2,7 @@ const consegne = [
   { titolo: "Individuazione dei bisogni", descrizione: "Dominio, interviste a utenti target, estremi ed esperti, sondaggio.", file: "C1/presentazione-npcs-c1.pdf" },
   { titolo: "Raffinamento e focus", descrizione: "Nuove interviste, brainstorming, personas e scenari.", file: "C2/presentazione-npcs-c2.pdf" },
   { titolo: "Task, storyboard e primi prototipi", descrizione: "Value proposition, analisi dei task, storyboard.", file: "C3/presentazione-npcs-c3.pdf" },
-  { titolo: "[Titolo consegna 4]", descrizione: "[Descrizione consegna 4]" },
+  { titolo: "Raffinamento del prototipo", descrizione: "Prototipo rifinito, flusso schermata per schermata e scelte di interazione.", file: "documentazione.html", etichetta: "Apri la documentazione" },
   { titolo: "[Titolo consegna 5]", descrizione: "[Descrizione consegna 5]" },
   { titolo: "[Titolo consegna 6]", descrizione: "[Descrizione consegna 6]" },
 ];
@@ -14,7 +14,7 @@ if (list) consegne.forEach((c, i) => {
   li.className = c.file ? "consegna c-green" : "consegna pending";
 
   const azione = c.file
-    ? `<a class="btn" href="${c.file}" target="_blank" rel="noopener">Apri la presentazione</a>`
+    ? `<a class="btn" href="${c.file}" target="_blank" rel="noopener">${c.etichetta || "Apri la presentazione"}</a>`
     : `<span class="stato">In arrivo</span>`;
 
   li.innerHTML = `
