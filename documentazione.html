@@ -21,7 +21,7 @@
 
     <section class="doc-intro">
       <h1>Documentazione del prototipo</h1>
-      <p class="lead">Il percorso nel prototipo, schermata per schermata, diviso per sezione dell'app. Per ciascuna spieghiamo cosa mostra e cosa può fare l'utente.</p>
+      <p class="lead">Il percorso nel prototipo schermata per schermata, diviso per area, e in fondo le scelte di progettazione che valgono per tutta l'app.</p>
       <div class="cta-row">
         <a class="cta" href="https://www.figma.com/proto/T4WD0UnW5KadHOsJFn3idu/Prototipi?node-id=2183-2214&amp;t=HvPMfi2PZxSaDYTr-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=2183%3A2212&amp;starting-point-node-id=2183%3A2315&amp;show-proto-sidebar=1" target="_blank" rel="noopener">Prova il prototipo</a>
         <a class="cta secondary" href="index.html">Torna alla home</a>
@@ -30,17 +30,18 @@
   </div>
 
   <main>
-    <section class="band surface">
+    <section class="band surface narrow">
+      <h2 class="band-title">Il percorso, schermata per schermata</h2>
       <ol class="timeline">
         <li id="home" class="tl-cat">
           <h2>Home e analisi del feed</h2>
-          <p>Il percorso principale: si collega un social, Clear analizza un campione del feed e mostra come la piattaforma ti ha profilato. Da lì puoi dire cosa vorresti vedere e ricevere consigli pratici.</p>
+          <p>È il percorso principale dell'app: l'utente collega un social, Clear analizza un campione del feed e mostra come la piattaforma lo ha profilato, poi l'utente indica cosa vorrebbe vedere e riceve dei consigli da applicare.</p>
         </li>
         <li class="tl-step">
           <div class="tl-text">
             <span class="step">01</span>
             <h3>Home</h3>
-            <p>Il punto di partenza. Il pulsante «Nuova analisi» avvia il collegamento di un social; sotto ci sono i social già analizzati, da riaprire con un tocco.</p>
+            <p>Dalla Home si avvia una nuova analisi con il pulsante «Nuova analisi», mentre sotto si trovano i social già analizzati, che si riaprono con un tocco.</p>
           </div>
           <img src="docs/screenshots/home/1-home.webp" width="428" height="839" loading="lazy" alt="Home di Clear con il banner «Il tuo feed. La tua scelta.», il pulsante Nuova analisi e le schede Instagram, TikTok e YouTube.">
         </li>
@@ -48,7 +49,7 @@
           <div class="tl-text">
             <span class="step">02</span>
             <h3>Scegli un'app</h3>
-            <p>L'utente cerca l'app di cui vuole analizzare la profilazione, oppure ne sceglie una dall'elenco delle più popolari.</p>
+            <p>L'utente cerca l'app di cui vuole analizzare la profilazione oppure la sceglie tra le più popolari.</p>
           </div>
           <img src="docs/screenshots/home/2-add-social.webp" width="428" height="839" loading="lazy" alt="Schermata «Scegli un'app» con barra di ricerca e le app più popolari, Booking e AirBnb.">
         </li>
@@ -56,7 +57,7 @@
           <div class="tl-text">
             <span class="step">03</span>
             <h3>Collega il feed</h3>
-            <p>Si salvano in una libreria i primi 100 post del feed e se ne incolla il link. Le tre istruzioni nel riquadro spiegano come fare; il pulsante «Avvia l'analisi» si attiva solo dopo aver inserito il link.</p>
+            <p>Per collegare il feed bisogna salvare in una libreria i primi 100 post e incollarne il link, seguendo le tre istruzioni del riquadro. Il pulsante «Avvia l'analisi» resta disattivato finché il link non è inserito.</p>
           </div>
           <img src="docs/screenshots/home/3-link-social.webp" width="428" height="839" loading="lazy" alt="Schermata «Analizza il tuo feed» con il campo per il link della libreria e tre istruzioni numerate.">
         </li>
@@ -64,7 +65,7 @@
           <div class="tl-text">
             <span class="step">04</span>
             <h3>Il tuo profilo sul social</h3>
-            <p>Il risultato dell'analisi: le categorie che compaiono nel feed, con quanti post su 100 appartengono a ciascuna. Il pulsante rosso elimina l'analisi.</p>
+            <p>Al termine dell'analisi compaiono le categorie presenti nel feed, ciascuna con il numero di post su 100 che le appartengono. Da qui si apre una categoria oppure si elimina l'analisi con il pulsante rosso.</p>
           </div>
           <img src="docs/screenshots/home/4-view-social.webp" width="428" height="839" loading="lazy" alt="Schermata «Il tuo profilo sul social» con le barre delle categorie: Tecnologia 38 post, Viaggi 28, Benessere 20, Altri temi 14.">
         </li>
@@ -72,7 +73,7 @@
           <div class="tl-text">
             <span class="step">05</span>
             <h3>Dettaglio categoria</h3>
-            <p>Aprendo una categoria si vedono la sua percentuale e gli argomenti specifici che la compongono. Una nota ricorda che i temi sono una stima, non un ritratto completo. La matita porta alla modifica.</p>
+            <p>Il dettaglio di una categoria ne mostra la percentuale e gli argomenti che la compongono, con una nota che ricorda che si tratta di una stima. La matita in basso porta alla modifica.</p>
           </div>
           <img src="docs/screenshots/home/5-expand-category.webp" width="428" height="839" loading="lazy" alt="Dettaglio della categoria Tecnologia: 38%, 38 post su 100, con gli argomenti Schede video e Software.">
         </li>
@@ -80,7 +81,7 @@
           <div class="tl-text">
             <span class="step">06</span>
             <h3>Correggi la categoria</h3>
-            <p>L'utente sceglie se vedere meno, uguale o più contenuti di quel tema, e può aggiungere un tema nuovo da scoprire. «Genera consigli» passa le preferenze all'AI; Clear non modifica direttamente il social.</p>
+            <p>L'utente sceglie se vedere meno, uguale o più contenuti di quel tema e, se vuole, aggiunge un tema nuovo da scoprire. Con «Genera consigli» le preferenze passano all'AI, perché Clear non interviene direttamente sul social.</p>
           </div>
           <img src="docs/screenshots/home/6-edit-category.webp" width="412" height="823" loading="lazy" alt="Schermata «Come vorresti migliorare il feed?» con le scelte Meno, Come ora, Più e i temi facoltativi Cultura, Cucina, Natura.">
         </li>
@@ -88,44 +89,98 @@
           <div class="tl-text">
             <span class="step">07</span>
             <h3>Consigli per il feed</h3>
-            <p>Azioni concrete da fare sul social per spostare il feed nella direzione scelta. In fondo si suggerisce di ripetere l'analisi su un nuovo campione per confrontare i risultati.</p>
+            <p>I consigli sono azioni da fare sul social per spostare il feed nella direzione scelta. In fondo la schermata suggerisce di ripetere l'analisi su un nuovo campione e confrontare i risultati.</p>
           </div>
           <img src="docs/screenshots/home/7-suggestions.webp" width="412" height="823" loading="lazy" alt="Schermata «Consigli per il tuo feed» con il riepilogo delle scelte e tre consigli numerati.">
         </li>
         <li id="esplora" class="tl-cat">
           <h2>Esplora</h2>
-          <p>La sezione per uscire dalla bolla: propone temi lontani da quelli che il feed mostra già.</p>
+          <p>Esplora aiuta a uscire dai temi che il feed propone di solito, partendo da un interesse dell'utente per arrivare ad argomenti vicini e a punti di vista diversi.</p>
         </li>
         <li class="tl-step">
           <div class="tl-text">
             <span class="step">08</span>
-            <h3>Fuori dai soliti temi</h3>
-            <p>Si cerca un tema o si sceglie una categoria tra quelle proposte, con altri spunti in fondo. Il pulsante cambia testo in base alla scelta, così è chiaro cosa si sta per esplorare.</p>
+            <h3>Da dove vuoi partire?</h3>
+            <p>L'utente cerca un tema oppure sceglie uno degli interessi emersi dal suo profilo, e il pulsante in basso cambia testo in base alla scelta, per esempio «Esplora Tecnologia».</p>
           </div>
-          <img src="docs/screenshots/esplora/1-esplora.webp" width="428" height="839" loading="lazy" alt="Schermata «Fuori dai soliti temi» con ricerca, le categorie Cultura (selezionata) e Natura, gli spunti Cucina, Scienza, Musica e il pulsante Esplora Cultura.">
+          <img src="docs/screenshots/esplora/1-esplora.webp" width="428" height="839" loading="lazy" alt="Schermata «Da dove vuoi partire?» con la ricerca, gli interessi del profilo Tecnologia (selezionato), Viaggi e Benessere e il pulsante Esplora Tecnologia.">
         </li>
         <li class="tl-step">
           <div class="tl-text">
             <span class="step">09</span>
             <h3>Temi vicini al tuo interesse</h3>
-            <p>Scelto un tema, Clear propone argomenti affini e contenuti da leggere o da provare, per guardarlo da un'altra prospettiva.</p>
+            <p>Per il tema scelto Clear propone argomenti affini e alcuni contenuti da leggere o da provare, che lo affrontano da un'altra prospettiva.</p>
           </div>
           <img src="docs/screenshots/esplora/2-esplora.webp" width="412" height="823" loading="lazy" alt="Schermata «Esplora Tecnologia» con i temi vicini Design, Scienza, Sostenibilità e due proposte: «IA generativa, oltre le promesse» da leggere e «Riparare invece di sostituire» da provare.">
         </li>
         <li id="profilo" class="tl-cat">
           <h2>Profilo</h2>
-          <p>Una sintesi di tutti i social analizzati, per vedere cosa li accomuna.</p>
+          <p>Il Profilo mette insieme tutti i social analizzati per mostrare cosa hanno in comune.</p>
         </li>
         <li class="tl-step">
           <div class="tl-text">
             <span class="step">10</span>
             <h3>Il tuo profilo generale</h3>
-            <p>Il filo comune dei tuoi profili, gli interessi che tornano su più piattaforme e l'elenco dei social inclusi. Una nota precisa che è una stima basata sui contenuti caricati, non un profilo ufficiale.</p>
+            <p>La schermata descrive in una frase il profilo complessivo ed elenca gli interessi che tornano su più piattaforme e i social inclusi nella sintesi. In fondo una nota precisa che si tratta di una stima basata sui contenuti caricati e non di un profilo ufficiale.</p>
           </div>
           <img src="docs/screenshots/profilo/1-profilo.webp" width="428" height="839" loading="lazy" alt="Schermata «Il tuo profilo generale» con il tratto «Curiosità e scoperta», gli interessi Tecnologia, Viaggi, Benessere e i profili Instagram, TikTok, YouTube.">
         </li>
       </ol>
     </section>
+    <section id="scelte" class="band narrow">
+      <h2 class="band-title">Scelte di progettazione</h2>
+      <p class="band-lead">Qui raccogliamo le scelte che valgono per tutte le schermate del prototipo.</p>
+
+      <h3 class="sub-head">Le tre aree</h3>
+      <ul class="rows rows-text">
+        <li><b>Home</b><p>Qui si analizza un social e si decide cosa cambiare, attraverso il percorso più lungo dell'app, di sette schermate.</p></li>
+        <li><b>Esplora</b><p>Serve a trovare temi nuovi partendo da un proprio interesse, in due schermate.</p></li>
+        <li><b>Profilo</b><p>Riassume in una sola schermata tutti i social analizzati.</p></li>
+      </ul>
+
+      <h3 class="sub-head">La navigazione</h3>
+      <ul class="rows">
+        <li>
+          <img src="docs/componenti/nav.webp" width="392" height="70" loading="lazy" alt="Barra di navigazione con Home, Esplora e Profilo; Home è attiva.">
+          <p>La barra in basso è presente in tutte le schermate, così si può cambiare area senza tornare indietro, e l'area aperta si riconosce dallo sfondo verde dietro l'icona.</p>
+        </li>
+        <li>
+          <img src="docs/componenti/header.webp" width="392" height="60" loading="lazy" alt="Freccia indietro a sinistra e logo Clear al centro.">
+          <p>In alto a sinistra c'è sempre la freccia per tornare alla schermata precedente.</p>
+        </li>
+      </ul>
+
+
+      <h3 class="sub-head">I componenti</h3>
+      <ul class="rows">
+        <li>
+          <img src="docs/componenti/barre.webp" width="384" height="236" loading="lazy" alt="Barre delle categorie: Tecnologia 38 post, Viaggi 28, Benessere 20, Altri temi 14.">
+          <p>Ogni categoria ha una barra lunga in proporzione ai post che occupa nel feed, e accanto riportiamo il numero esatto, così due categorie simili si confrontano senza dover stimare a occhio la lunghezza.</p>
+        </li>
+        <li>
+          <img src="docs/componenti/pillole.webp" width="376" height="90" loading="lazy" alt="Pillole Meno, Come ora e Più; Più è selezionata.">
+          <p>Le pillole servono quando le risposte sono poche e brevi, e quella scelta diventa verde piena.</p>
+        </li>
+        <li>
+          <img src="docs/componenti/ricerca.webp" width="376" height="70" loading="lazy" alt="Barra di ricerca «Cerca un'app» con la lente.">
+          <p>La ricerca è uguale in Scegli un'app e in Esplora.</p>
+        </li>
+        <li>
+          <img src="docs/componenti/riquadro.webp" width="376" height="204" loading="lazy" alt="Riquadro «Prima di avviare» con tre istruzioni numerate.">
+          <p>Istruzioni e riepiloghi stanno in un riquadro verde chiaro, separati da quello che l'utente deve fare.</p>
+        </li>
+      </ul>
+
+      <h3 class="sub-head">I pulsanti</h3>
+      <div class="buttons">
+        <figure><img src="docs/componenti/principale.webp" width="196" height="72" loading="lazy" alt="Pulsante verde «Genera consigli»."><figcaption>Azione principale</figcaption></figure>
+        <figure><img src="docs/componenti/disattivato.webp" width="172" height="70" loading="lazy" alt="Pulsante grigio «Avvia l'analisi»."><figcaption>Disattivato</figcaption></figure>
+        <figure><span><img src="docs/componenti/modifica.webp" width="64" height="64" loading="lazy" alt="Pulsante rotondo con la matita."><img src="docs/componenti/elimina.webp" width="64" height="64" loading="lazy" alt="Pulsante rotondo rosso con il cestino."></span><figcaption>Modifica ed elimina</figcaption></figure>
+      </div>
+      <p class="note">In ogni schermata c'è un solo pulsante verde, in basso al centro, con un testo che dice cosa fa e che resta grigio finché manca un dato.<br>
+        Modificare ed eliminare sono invece pulsanti rotondi in basso a destra, e il rosso lo usiamo solo per eliminare.</p>
+    </section>
+
   </main>
 
   <footer class="site-footer">
