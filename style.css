@@ -395,7 +395,7 @@ cite { font-style: normal; font-size: 0.85rem; color: var(--on-deep-faint); }
   .hero { grid-template-columns: 1fr; min-height: 0; }
   .hero-mockup img { height: auto; width: min(260px, 70vw); }
   .nav-section { display: none; }
-  .hero .cta-row { display: none; }
+  .hero .cta:not(.secondary) { display: none; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
