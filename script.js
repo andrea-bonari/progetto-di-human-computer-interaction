@@ -2,7 +2,7 @@ const consegne = [
   { titolo: "Individuazione dei bisogni", descrizione: "Dominio, interviste a utenti target, estremi ed esperti, sondaggio.", file: "C1/presentazione-npcs-c1.pdf" },
   { titolo: "Raffinamento e focus", descrizione: "Nuove interviste, brainstorming, personas e scenari.", file: "C2/presentazione-npcs-c2.pdf" },
   { titolo: "Task, storyboard e primi prototipi", descrizione: "Value proposition, analisi dei task, storyboard.", file: "C3/presentazione-npcs-c3.pdf" },
-  { titolo: "Raffinamento del prototipo", descrizione: 'Prototipo rifinito, flusso e scelte di interazione, <a href="C4/materiale-valutazione-euristica.pdf" target="_blank" rel="noopener">valutazione euristica</a>.', file: "documentazione.html", etichetta: "Apri la documentazione" },
+  { titolo: "Raffinamento del prototipo", descrizione: 'Prototipo rifinito, flusso e scelte di interazione, <a href="C4/materiale-valutazione-euristica.pdf" target="_blank" rel="noopener">readme</a>.', file: "documentazione.html", etichetta: "Apri la documentazione" },
   { titolo: "[Titolo consegna 5]", descrizione: "[Descrizione consegna 5]" },
   { titolo: "[Titolo consegna 6]", descrizione: "[Descrizione consegna 6]" },
 ];
