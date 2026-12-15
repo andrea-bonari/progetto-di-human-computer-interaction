@@ -329,7 +329,7 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
   margin: 0 0 80px;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
 .consegna {
@@ -369,6 +369,8 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
 .consegna.pending .head { background: transparent; color: #a3a8a6; }
 .consegna.pending h4 { color: var(--muted); font-weight: 600; }
 .consegna.pending .stato { margin-top: auto; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+
+.consegna.finale { grid-column: 1 / -1; }
 
 .c-green { --c: var(--green); --c-bg: var(--green-bg); }
 
