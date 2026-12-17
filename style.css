@@ -211,15 +211,8 @@ nav .cta:hover { text-decoration: none; }
   display: grid;
   gap: clamp(48px, 6vw, 80px);
 }
-.problema {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  gap: clamp(32px, 6vw, 96px);
-  align-items: end;
-}
-.problema h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; max-width: 18ch; }
+.problema h2 { margin: 0; font-size: clamp(2.4rem, 5.5vw, 4.6rem); line-height: 1.05; max-width: 22ch; }
 .hl-deep { color: var(--green-light); }
-.problema p { margin: 0; font-size: 1.1rem; color: var(--on-deep-muted); max-width: 52ch; }
 .quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px); }
 .quote { margin: 0; padding-top: 20px; border-top: 1px solid rgba(234, 242, 232, 0.25); }
 .quote-tag { font-size: 0.95rem; font-weight: 700; color: var(--green-light); text-decoration: none; }
@@ -301,14 +294,9 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
 .buttons span img { display: block; width: 50px; height: 50px; }
 .buttons figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); }
 
-.progetto-head {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: clamp(32px, 6vw, 96px);
-  margin-bottom: 72px;
-}
-.progetto-head h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.2rem); }
-.progetto-head p { margin: 0; font-size: 1.2rem; max-width: 56ch; }
+.progetto-head { margin-bottom: 72px; }
+.progetto-head h2 { margin: 0 0 16px; font-size: clamp(2rem, 4vw, 3.2rem); }
+.progetto-head p { margin: 0; font-size: 1.2rem; color: var(--muted); }
 
 .sub-head {
   display: flex;
@@ -405,7 +393,7 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
 .gh:hover { opacity: 0.7; }
 
 @media (max-width: 860px) {
-  .quotes, .problema, .feature, .progetto-head, .rows li { grid-template-columns: 1fr; }
+  .quotes, .feature, .rows li { grid-template-columns: 1fr; }
   .rows li { gap: 16px; }
   .rows img { justify-self: center; max-width: min(calc(100% - 32px), 240px); }
   .rows-text li { grid-template-columns: 84px minmax(0, 1fr); }
