@@ -270,7 +270,7 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
   border-bottom: 1px solid var(--rule);
 }
 /* riquadro bianco: il fondo bianco dei ritagli si confonde col riquadro */
-.rows img, .buttons figure > img, .buttons figure > span {
+.rows img, .buttons figure > img {
   display: block;
   box-sizing: content-box;
   max-width: calc(100% - 32px);
@@ -288,10 +288,7 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
 
 .buttons { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px 48px; }
 .buttons figure { margin: 0; }
-.buttons figure > span { display: flex; gap: 8px; max-width: none; }
-.buttons figure > img, .buttons figure > span { padding: 10px; }
-.buttons figure > img { width: auto; height: 50px; }
-.buttons span img { display: block; width: 50px; height: 50px; }
+.buttons figure > img { width: auto; height: 48px; max-width: none; padding: 10px; }
 .buttons figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); }
 
 .progetto-head { margin-bottom: 72px; }
@@ -415,7 +412,7 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
   .tl-step { grid-template-columns: 1fr; }
   .tl-step img { max-width: 220px; }
   .buttons { gap: 20px 16px; justify-content: center; text-align: center; }
-  .buttons figure > img, .buttons figure > span { margin-inline: auto; }
+  .buttons figure > img { margin-inline: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
