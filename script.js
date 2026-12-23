@@ -3,6 +3,8 @@ const consegne = [
   { titolo: "Raffinamento e focus", descrizione: "Nuove interviste, brainstorming, personas e scenari.", file: "C2/presentazione-npcs-c2.pdf" },
   { titolo: "Task, storyboard e primi prototipi", descrizione: "Value proposition, analisi dei task, storyboard.", file: "C3/presentazione-npcs-c3.pdf" },
   { titolo: "Raffinamento del prototipo", descrizione: 'Prototipo rifinito, flusso e scelte di interazione, <a href="C4/materiale-valutazione-euristica.pdf" target="_blank" rel="noopener">readme</a>.', file: "documentazione.html", etichetta: "Apri la documentazione" },
+  { titolo: "Valutazione euristica", descrizione: "Analisi di Ciby, l'app del gruppo Maggical, per individuarne i problemi di usabilità in base alle euristiche di Nielsen.", senzaFile: true },
+  { titolo: "[Titolo consegna 6]", descrizione: "[Descrizione consegna 6]" },
   { titolo: "[Titolo consegna finale]", descrizione: "[Descrizione consegna finale]", num: "Consegna finale", finale: true },
 ];
 
@@ -10,7 +12,7 @@ const list = document.getElementById("consegne-list");
 
 if (list) consegne.forEach((c, i) => {
   const li = document.createElement("li");
-  li.className = (c.file ? "consegna c-green" : "consegna pending") + (c.finale ? " finale" : "");
+  li.className = (c.file || c.senzaFile ? "consegna c-green" : "consegna pending") + (c.finale ? " finale" : "");
 
   const azione = c.file
     ? `<a class="btn" href="${c.file}" target="_blank" rel="noopener">${c.etichetta || "Apri la presentazione"}</a>`
@@ -23,7 +25,7 @@ if (list) consegne.forEach((c, i) => {
     <div class="body">
       <h4>${c.titolo}</h4>
       <p>${c.descrizione}</p>
-      ${azione}
+      ${c.senzaFile ? "" : azione}
     </div>
   `;
   list.appendChild(li);
