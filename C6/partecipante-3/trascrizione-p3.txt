@@ -1,0 +1,185 @@
+Quando dobbiamo fare una sessione di user testing, ho qualche domanda per i test e poi spiego
+come funziona user testing, quello che faremo in questa sessione, dove avremo 20-25 minuti,
+massimo in totale tutto, e poi ti devo far utilizzare il nostro prototipo dove appunto dovrai fare
+qualche task che ti dirò io e poi ti farò alcune domande finali e il resto è capito più o meno? Vai!
+Allora, ok... Allora, questo è il nostro prototipo che abbiamo sviluppato e qui dobbiamo metterlo
+un po' a prova, dobbiamo mettere a prova l'app in tempo di fare errori, poi il feedback, non
+importa. Innanzitutto, ti va bene quello che stai per fare? Sì. Perfetto.
+Faccio ancora qualche domanda veloce, per esempio. Per cominciare... Maggietto... Ingegneria
+in che campo? Magistrale. Maggistrale, yes.
+Perfetto. Quale social usi seriamente? Whatsapp, Instagram. Ok.
+E quello che usi più spesso? Whatsapp. Whatsapp, ci sta. In un giorno normale, quanto tempo
+passi sui social? Fai un Whatsapp mai di Instagram? Mentre... Ah, mezz'ora.
+Mezz'ora, ok. L'ultima volta che hai aperto Instagram? Nei tuoi feed? No. Consigliari? Cosa
+c'era? Se puoi dirlo.
+Circa... No, video di calcio, bene. Ok, queste cose qua. Da 1 a 7, le scale sono solitamente da 1
+a 7. Nei tuoi feed? Nei tuoi feed.
+Quanto sono dei tuoi feed? Cioè, quante volte mostri? 6. 6, 6. Ok. Quindi mostro l'esempio
+sempre con i calci. Sì, sì, sì.
+Quanto ti è chiaro perché ti compongono certi contenuti? Come... Domanda, serve la
+videocamera? Possiamo toglierla per esprimere un po' di dati che mandiamo? Potete toglierla,
+tanto io registro solo l'audio. Basta che tu magari fai delle foto a lui mentre smetta con la
+simulazione. Faccio le foto, sì, sì.
+E poi basta, non serve. Ok. Se vuoi toglierla anche te, così esprimiamo un po' di ricerche.
+Perfetto. Comunque noi dobbiamo fare quello che si chiama finta laudi. Quindi c'è il personale
+link comandato, c'è il primo link.
+Quello dell'utente è completamente nuovo. Ti leggerò alcune situazioni e una alla volta fai quello
+che ti viene naturale. Non sei assolutamente bloccato.
+Dovresti, come te hai già spiegato la tua auto, provarla. Devi dirmi cosa pensi mentre vai avanti.
+Resti fermato.
+
+Sembra intuitivo, sembra intuitivo. Cosa capisci, non capisci. Quali sono gli aspetti che ti
+sembrano naturali e quali no.
+Quando pensi che l'attività è la tasca che ti do, dimmi o finito. Ok. Se mi fai una domanda, magari
+ti rispondo alla fine della tasca per capire bene il processo.
+Quindi, innanzitutto, questa è la schermata iniziale. Guardandola, che app ti sembra? Cosa ti
+sembra che faccia, cosa ti sembra che servi quest'app? Poi riesco a toccare e poi rispondo. Boh,
+sembra un'app che analizza e fornisce statistiche sull'utilizzo di vari social, una roba del genere.
+Ok. Mentre non c'è un momento giusto e sbagliato, non ti darò conferme. Questo è quindi il primo
+link.
+Ti darò adesso la prima tasca. Si chiama, appunto, capire come il web vi veda. Quindi, fai finta
+che passi molto tempo su Instagram e ti chiedi che idea hai fatto su Instagram di me.
+Ok? Immagina di aver salvato 100 post, qualsiasi blog che fai, del tuo feed in una volta, 100 post
+circa, e vuoi scoprire quale tema riempie di più il tuo feed. Ok? E nella tecnologia... Ok. Quindi
+adesso ti chiedo da qua, ok, devi riuscire a analizzare Instagram.
+Ok? Considerando che hai già salvato 100 post. Ok? E vedere le percentuali ok, di categorie che
+ti escono nel tuo feed di Instagram, eccetera, dall'app. Vai pure e parla mentre... Ok.
+Faccio nuova analisi, mi compaiono vari social, mi chiesto Instagram, quindi andrò su Instagram.
+No. Hai già il video del mistero? Mi succede già.
+Vedi il feed di Instagram? No, ti direi che devo aprire Instagram. Ok. Il mio feed di 100 post.
+Ops. Ok. Registra schermo.
+Facile. Scendo. Ops.
+Ok. Interrompo la registrazione. Carico la registrazione dello schermo.
+Carico la registrazione dello schermo. Ovviamente Figma è latente, non è una simulazione finta.
+Ci sta anche la lenta.
+Ok, un secondo. Ok, qua Figma si è bloccato sul telefono. Un secondo.
+Lo riavviamo velocemente. Ok, un secondo. Ok.
+Allora. Ok. Dove devi caricare? Quindi carico la registrazione.
+100 post riconosciuti. Abbio una analisi. Ok.
+E qua vedo le categorie di post. Ok. Devi dirmi quando pensi che hai aggiunto il task che ti ho
+
+assegnato.
+Penso di averlo fatto. Ok. Attualmente qui troviamo i risultati dell'analisi.
+Da 1 a 7. Quanto è stato facile? 1 a 7. Ok. Perché questo voto? Beh, perché era ben guidato. Ok,
+abbastanza intuitivo.
+Raccontami con due parole. Cioè, se questo fosse una simulazione effettiva. Quanto scoperti,
+praticamente, di... Praticamente quello che sta detto qui.
+Questa è una simulazione, però... Ma riguardo come funziona o il concetto dietro l'albero? Il
+concetto. Ah, carino. Cioè, è curioso sapere categorie dopo un paio di mesi spesso.
+Ok. 38% viaggi. Secondo te cosa significa? Che tra quei 100.000 e 38.000 riguardano viaggi...
+Ok.
+C'è stato un punto in cui ti sei fermato, secondo me. Durante la task. No.
+Ok. Ok. Perfetto.
+Passiamo quindi al secondo task. In questo caso il secondo task significa modificare il tuo profilo.
+Nel tuo feed c'erano troppi viaggi.
+Ok. Te ne hai accorto appunto dalla prima task. Ne vorresti di meno.
+E vorresti più tecnologia. Soprattutto, in particolare, AI. Ok.
+Fatti dire dall'app come fare. Inizia pure a battere. Boh, direi... Personalizza il feed.
+Ok. Quali categorie vuoi personalizzare? Se vorresti vedere risultati delle analisi che non
+cambiano. Beh, abbiamo detto viaggi, meno viaggi, più tecnologia.
+Giusto? Sì. Ok. Ok.
+Ah, ok. Tecnologia. Avevo detto aumentare un pochino... Aumentare il tuo tecnologia e diminuire
+i tuoi effetti.
+Boh, aumentiamo... Facciamo... Vabbè, 30% comunque è già un aumento. Mentre viaggi
+facciamo un po' di meno. Quindi... Boh, anche 30%.
+Ok. Eh, basta. Non c'erano altri... Non c'erano altri segretari.
+Non c'erano altri segretari. Questi li per i tuoi feed. Eccoli qua.
+Tecnologia cercheria. Segui un po' di tecnologie. Segui post utili.
+Segnali post che non vuoi. Segui oltre. Ok.
+
+Direi che ci siamo. Pensi... È arrivata. Sì.
+Concludo e torno a tavola. Ok. Perfetto.
+Domanda 7. Quando ti è stata facile trovare il tasto? 7. Ok. Perchè questo voto? Beh, è stato
+abbastanza inquieto. Ok.
+Ora... Che ti hanno dato questi consigli? Una volta che apri Instagram... Pensi che saranno
+consigli che potresti seguire facilmente? Sì, decisamente. Ok. Quali quei consigli ti hanno
+mostrato? Se questo è vero.
+Ma, vabbè. Per aumentare le cose... I reel di tecnologia. Segui le pagine che ne parlano.
+Ok. E... Viaggi, vabbè. I miei consigli quasi banali.
+Sì, sì, sì. Però comunque... Ci sono consigli. Mi servono per l'unico.
+Sì, sì, sì. Beh. Sì, sì, sì.
+Ok. C'è qualcos'altro? C'è qualcos'altro che... Volevi cambiare e che non hai trovato? Non so
+quanto ti ho dato. Ma... Non è stata... Una selezione? No, ma... Ok.
+Ora passiamo al terzo task. Che è l'ultimo. Visual.
+Il principale. Che significa scoprire i nuovi interessi. I viaggi ti piacciono.
+Ok. Lo hai sempre assistenete. Trovo nell'app qualcosa che ti consiglia cose nuove.
+Che ti incuriosiscono vicino a questo interesse. Hai viaggi, quindi. Questo è il task.
+Sempre su Instagram? No, in generale. In generale. Allora, andrei su Esplora.
+Dove partire? Mi interessa scrivere il continuo. Vabbè, direi viaggi. Ok.
+Esploriamo i viaggi. Ok. C'è un'opera viaggi che mi vicina a viaggi.
+Tutti gli oggetti. Numeri prospettivi. Non si intende che... Ho fatto la tasca.
+Si, si. Ok. Quindi 1, 7, 4, 5, 6, 7. Ok.
+C'era sempre il tasto letteralmente Esplora. Ok. Ok.
+Ok. Ok. Sui tuoi social, c'è mai capitato di dare sezioni per esplorare alcune cose che ti
+appassionano in particolare? Tipo mistero.
+Vabbè, oltre la barra delle ricerche con magari possibilità di inserire un hashtag o cose del
+
+genere, no. Ok. Quindi una cosa così ti ispira? Tipo un modello dell'app? Ma sì, sembra carino,
+però non so se comunque userei un app per esplorare questi prodotti.
+Penso che un motore di ricerca banale potrebbe essere una delle mie scelte. Allora ti faccio
+prossimamente due tasche aggiuntive. Mi prendo prossimamente il secondo link.
+Ok. Fai in finta che è passato un mese analizzato anche TikTok e YouTube. Dove vedi più
+tecnologie? Cioè in quale social vedi più tecnologie? E nel tuo profilo generale, quindi nel tuo
+profilo generale, dove è cresciuta e dove è diminuita la frequenza di tecnologie? Questa tasca.
+Beh, dovrei capire un attimo la leggenda delle barbe. Aspetta un attimo. Ok.
+Beh, tecnologie per Instagram non ricordo più quant'era prima, però qui pare abbastanza uguale.
+Sicuramente su YouTube è la parte maggiore. Da cosa dici questo? Dalla grandezza del pezzo di
+anello che lo circonda di quel programma.
+E ci sarebbe un altro? Cioè, riusci a trovare magari un'altra cosa che ti mostri? Ah beh, sì. Il
+Canvas Opera c'è proprio la percentuale precisa per la voce e tecnologie. Riusci a vedere nel tuo
+profilo generale quindi come è cresciuta e diminuita? Eh, boh.
+Qua? Sì, beh, direi qua. Come è cambiato il tuo feed? Tecnologia in generale aumentata del 2%.
+Ok.
+E no, posso dire che era questo che era che pidevano qua. Quindi pensi di altre cose? Sì. Ok.
+Ora, questo task è finito, ma se chiedessi di trasferire di più fino all'assessore di filo, riusci a
+vedere un modo per confrontare tra le app quale l'app con più tecnologie migliori e più efficace?
+Allora... Nel tuo profilo generale. Questo è tutto. Ah, ok, ok.
+Quindi, aspetta. Ah, confronti social, ecco qua. Questa c'è la confronto agli associati Mozilla
+Authenticare sotto il consultorio per vedere i suoi risultati.
+Scusami, qual'era la tasca? La tasca era WebStorm è realizzato di top di YouTube. Dove vedi la
+tecnologia? Eh, sì, lo vedo chiaramente da qua. Ok, ok.
+Quindi da cosa hai capito che è graziosa? Dalla dal feed di conoscenza. Eh... Aspetta un
+secondo. Tutto dentro? Beh, dentro tecnologia, sì.
+Oh, sbagliato. Com'hai cambiato il tuo feed? Tecnologia più 2% le va qua. Perfetto.
+Ultima tasca. Non vuoi più lasciare queste app, ricordatevi social. Toglili tutti i risultati di social.
+Vediamo se da qua si può fare. Appello. Ok.
+Nice. L'analisi del profilo di Instagram? Yes. Yes.
+
+Yes. Guarda, ho completato la tasca. Oh, sì.
+Pensi che ci sia un modo per toglierti contemporaneamente? Se sì, dove te lo aspetti? Se sì,
+vabbè, me lo aspetto o qua nelle impostazioni o sul profilo. Ok. Qua non c'è, quindi direi un
+secondo.
+Stop. Ok. E elimina tutte le analisi.
+Quindi, ok. Perfetto, quindi anche qua si è andato facile. Sì.
+Sì, sì. Secondo te i dati sono qua? Da qualche parte? Se questo fosse un'app vera? Beh, sì,
+sicuramente sì. Se fosse un'app vera immagino che si.
+Ok. Però da qua non si nota dall'app? Eh, no, no. Non si nota, sì.
+Bene. Abbiamo finito, quindi, le impostazioni tasche. Quindi faccio adesso il questionario susso.
+Cioè, sono dieci domande per il mi da 1,5 quanto sei d'accordo. Ok. Senza testaciolo, ok? Pensi
+che mi piacerebbe usare questo sistema frequentemente? Tre.
+Ok. Ho trovato il sistema inutilmente complesso Uno. Ho pensato che il sistema sia facile da
+usare Quattro.
+Penso che avrei bisogno del supporto di una persona tecnica per poter utilizzare questo sistema
+Uno. Ho trovato le vere funzioni di questo sistema ben integrate Quattro. Ho pensato ci fossero
+troppe incoerenze nel sistema Due.
+Immagino che la maggior parte delle persone imparerebbe usare questo sistema molto
+rapidamente Quattro. Ho trovato il sistema molto pesante da usare Uno. Mi sono sentito molto
+sicuro nell'usare il sistema Quattro.
+Ho avuto bisogno di imparare molte cose per poter utilizzare il sistema Uno. Ok. Perfetto.
+Bene. Siamo arrivati quindi alla fine e faccio pure qualche domanda finale e poi mi ho finito. Se
+un amico mi chiede cosa è questa app che ho utilizzato cosa gli spoglio? È un'app per analizzare
+il feed di vari social.
+Ok. Questa è stata la parte più facile e invece quella che ti ho trovato per il tempo ma non ho
+riscontrato questa difficoltà in nessuna in nessuna tasca. Ok.
+C'è qualcosa che aspettavi di trovare e non c'era. Ma ti fidi di queste percentuali che tieni allo
+schermo? Cosa te le farebbe credere di più? Come me le farebbe scusate? Come te le farebbe
+credere di più il sistema? Cioè, le varie percentuali che mi stavo per esempio registrando ti fidi
+che quelle potrebbero essere effettive anche questa reproduzione? C'è un modo per magari farti
+vedere che c'è fatti credere che quelle siano effettivamente quelle social che non so mostrano
+
+tipo qualcosa allo schermo più tipo per esempio dei post. Sì, beh magari creare delle cartelle con
+i post che effettivamente riguardano categoria che per avere per avere l'analisi bisogna salvare
+almeno 30 post Tu in generale c'hai già i tuoi 100 post all'hotelfeed ma se non ce li hai se ti
+metteresti lì salveresti 100 post Ma dipende se nemmeno mancassero tipo 10 magari sì se
+nemmeno mancassero 60 no Se potessi cambiare una sola cosa se c'è qualche cosa
+cambieresti? Così non mi viene in mente No Ehm Non lo so Beh direi che va bene Nice
