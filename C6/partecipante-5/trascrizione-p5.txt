@@ -1,0 +1,251 @@
+per partire dalla registrazione.
+Allora, prima di cominciare ti avevo inviato prima un attimo la nostra homepage
+per farti capire un attimo che cos'è il nostro progetto.
+Nel particolare Clear è un'applicazione mobile che dovrebbe aiutare i suoi utenti
+a capire come le piattaforme social ti profilano.
+E in caso, se vuoi, modificare le preferenze per calibrare un attimo il tuo feed,
+scoprire dei nuovi interessi, anche a fine i tuoi gusti.
+E allora, quello che ti chiederemo di fare è che ti invieremo un link
+che sarà del nostro prototipo.
+Dovrai seguire dei task, sostanzialmente, non guidati da noi.
+Noi ti diciamo prova a fare questo e te provi a farlo intuitivamente.
+Mentre lo fai, dici ad alta voce quello che stai pensando e facendo in quel momento.
+Ok.
+Per prima cosa, dobbiamo partire...
+Posso farlo da mobile o posso farlo anche da computer?
+Teoricamente anche da mobile, ma ti consiglio di farlo da computer.
+Ok.
+Allora, per prima cosa, dobbiamo fare un attimo un velocissimo questionario.
+Che anni hai?
+Ventura.
+Cosa fai nella vita? Studi? In che campo? In caso?
+Studio nell'ambito della cyber security e lavoretti sempre nello stesso ambito di back bounty.
+Ok.
+E che social usi regolarmente? Qual è quello che apri di più?
+Instagram.
+Solo Instagram?
+Blue Sky. Instagram, Blue Sky e Twitter sono i tre.
+Ok, ok.
+E generalmente quanto tempo passi sui social in una giornata tipica?
+Tre ore.
+Tre ore, ok. Adesso, ha ragione un attimino.
+L'ultima volta che hai aperto magari il tuo feed Instagram, qual è la cosa che hai visto di più?
+L'ultima volta è stata informazione sulla situazione globale attuale in quale l'attacco sotto l'idenza Cuba.
+Ok, ok, ok.
+E adesso ti chiederò un attimo di gradare da 1 a 7 questa domanda e il tuo feed per l'appunto, da 1 a 7.
+Quanto ti sembra ripetitivo?
+Quattro.
+Potresti fare un esempio del perché?
+Perché mi dà informazioni ripetitive riguardo alle situazioni di gioco di notizie, ma per una mia scelta di come ho sfrutturato io il feed, di come ho sfrutturato il mio feed, sull'avere le stesse informazioni da più fonti.
+Ok, ok.
+E mentre da 1 a 7, quanto ti è chiaro il perché ti compaiono dei contenuti che ti mostra il feed?
+6, mezzo a 7.
+E come mai gli dai questo voto?
+Perché a parte qualche singola eccezione di contenuti randomici che posso avere delle vie non certe perché mi compaiono, la maggior parte sono contenuti che con il mio feed sono contenuti che ho scelto di vedere.
+Grazie per le informazioni.
+Adesso ti invierò un link in chat.
+Appena lo secondino.
+Chiederei dirlo e firmo.
+Si sta ancora registrando.
+Quello che dovrai fare, questo chiaramente è un prototipo guidato, quello che dovrai fare nello specifico è che io ti leggerò delle situazioni, una alla volta, e te quello che dovrai fare è fare un attimo quello che ti è stato chiesto, come ti viene naturale, intanto dirmi un attimo cosa stai pensando, tipo cosa stai guardando dell'app, cosa ti aspetti, cosa non capisci.
+Perché è molto importante questa cosa e quando pensi di aver finito nella situazione che ti ho detto, lo dici esplicitamente.
+Per esempio, proprio dicendo ho finito e se fai delle domande potrai non risponderti subito, eventualmente potrai risponderti solo alla fine.
+Adesso, proprio guardando un attimo questa schermata, senza dire niente.
+Cosa ti sembra che faccia?
+Cosa ti sembra che serva questa applicazione?
+Intercetti il feed di social media per comprendere cosa è condotto nei vari feed.
+Quindi capi in base al profilo dell'utente.
+Possiamo partire dalla prima...
+Quindi ti dirò, sii molto tempo su Instagram e ti chiedi che idea si sia fatto di te.
+Immagina di aver già salvato cento post nel tuo feed in una raccolta.
+Scopri un attimo quale tema riempie di più il tuo feed e nella tecnologia.
+Di cosa si parla di più?
+Prima questione di indagini del feed.
+Perché come sono state le reazioni che ho bisogno di tuttavia una nuova analisi.
+E come stiamo parlando di feed di Instagram, indicare che sia un feed, che sia Instagram.
+Impastando il feed del feed, hai detto che ho già salvato più di cento.
+Quindi da questa demo deduco che sia già presente il video del file del telefono.
+Io devo, tramite questa demo, devo simularlo io.
+In questa demo ti hai già dato il video.
+Ok.
+Quindi devo caricare il video.
+Post, ok.
+Adesso avverrà un'analisi e nel frattempo farà un'analisi.
+Questa è la tua domanda che mi fa.
+Questa è la tua domanda oltre a...
+Sì, scopri quale tema riempie di più il tuo feed.
+E nella tecnologia di cosa si parla di più.
+Ok, il tema generico del mio feed si nota che è il tema dei viaggi.
+Che parla principalmente delle destinazioni e dei soggiorni, secondo il tuo tema.
+Nella tecnologia la maggior parte dei post salvati, quindi quello che indica sul mio feed,
+è riguardante le schede video seguiti dai software.
+La deluzione così da quello che indica la schermata è il terzo...
+La tecnologia comunque è il terzo argomento più presente, sembrerebbe.
+Non si è terminato.
+Perfetto.
+Sette.
+Quanto è stato facile fare questa cosa?
+Sette.
+Quindi l'hai trovato molto intuitivo, sostanzialmente?
+Sì.
+Cos'è che hai scoperto, un attimo, a parole tue?
+Secondo te cosa significano queste percentuali?
+Vedendo anche da quello che indica la schermata, le percentuali sono calcolate su quello che
+contiene, quello tra i post salvati, quello che è salvato tra i post, in base ai 100 post
+salvati, la percentuale di quanti quegli argomenti sono presenti, quindi il 28% dei post
+deduco sia riguardante a viaggi, dei successori giorni, e quindi dalla percentuale su quanto
+presenti ogni argomento, e poi indica, se c'è un argomento, da quanti post sono presenti,
+salvati per quale argomento in particolare.
+Possiamo procedere con la prossima task, rimanendo in questa schermata.
+Nel tuo feed ci sono troppi viaggi, e ne vorresti di meno, e nel mentre vorresti più
+tecnologia, soprattutto IA.
+Fatti dire dall'applicazione come fare.
+Calcolando che appena finita l'analisi del feed, deduco che bisogna fare tramite l'impostazione
+personalizzato al feed, indicandogli che cosa si vogliono più, poi chiede di indicare
+cosa voglio prevedere, quindi deduco calcolando che hai detto che si vuole vedere più IA nel
+mio feed, deduco deve indicare quindi tecnologia, come un altro tema, e poi indicarli...
+Avevo detto anche meno viaggi.
+Ah, quindi indicare, indicare, voglio modificare il percentuale di tecnologia di viaggi, allora,
+vedo che posso farlo in entrambe, posso aumentare, indico che voglio aumentare la percentuale
+di tecnologia del mio feed, la di questo slider, aumentando, ho detto con soprattutto AI, quindi
+gli do una priorità sull'AI, gli indico che voglio vedere meno viaggi, quindi
+riduco lo slider, adesso posso, deduco, posso lasciarlo così com'è al momento e faccio
+generare consigli, ho terminato.
+Ok, 7.
+Quanto è stato facile?
+7.
+Ok, quindi sempre intuitivo, come il task di prima o un po' più difficile secondo te?
+Penso che per me come prima, però per l'utente normale mi possa essere rilevamente più
+complesso perché non è specificato nella schermata di selezione degli argomenti
+che poi si è sezzato più di argomenti in contemporanea.
+Io da programmatore, anche programmatore web, ho notato a casella quadrata e l'ho associata
+alla selezione multipla.
+una persona senza aspettata potrebbe confondersi al riguardo, se mi è indicata.
+Capito, perfetto.
+E questi consigli che ti vengono dati dall'applicazione, li seguiresti davvero?
+Magari qualcuno non lo seguiresti?
+Seguirei perché comunque è più o meno.
+La parte tecnologica seguirei, viaggi, sì, sono consigli che seguirei, sono anche cose
+che ho già attuato per tutt'ora il mio feed personale.
+Al di fuori invece del task che ti ho appena dato, visto che anche hai smanettato un po' con
+le impostazioni che c'erano prima, c'era qualcosa che avresti voluto cambiare in caso e che
+non hai trovato?
+Quindi, no, nessuna.
+Perfetto.
+Passiamo al prossimo task.
+I viaggi ti piacciono, ma vedi sempre le stesse mete.
+Trova nell'app qualcosa di nuovo che ti incuriosisce vicino a questo interesse e spiegami perché
+te lo propone.
+Io vorrei andare su Explora, indicare i viaggi.
+Stai pensando in questo momento?
+Sto ragionando su qual è la richiesta del task, specialmente.
+Se hai una questione sempre legata alla questione del feed, quindi hai consigli prima su modificare
+il feed, oppure sulla sezione Explora, per esplorare gli interessi.
+Mask dice, trova nell'atto qualcosa di nuovo che ti incuriosisce.
+Sì, altrimenti penso di aver fatto.
+È corretta questa cosa, staresti dovuto andare qua e cliccare uno di quelli che volevi,
+di che ti interessava.
+E da 1 a 7, quanto ti è stato facile trovare un attimo questo task?
+È abbastanza semplice, non mi era chiara, in più che altro un po' la richiesta del task e basta.
+Ok, ok.
+Per quanto riguarda non capivo se era sempre una questione riguardante all'algoritmo o meno.
+Vengono dati dei motivi.
+Scusate un attimo.
+Scusate un attimo.
+Quindi mi è sfuggito un attimo, mi è votato da 1 a 7 della facilità.
+Ah, 6.
+Ok, perfetto, grazie.
+Questi viaggi che c'erano qua, quale sceglieresti eventualmente e il motivo che ti dà l'applicazione?
+Ti convince effettivamente, oppure...
+Scusate un attimo, mi ha chiamato un attimo.
+Uno che mi intrigherebbe sarebbe Toscana Senza Auto, come interesse per...
+Ho chiamato un attimo che mi stanno arrivando chiamate.
+Tra le mete varie mi verrebbe...
+Questa rappresentante Toscana Senza Auto e la motivazione sulla mobilità aiuta a questione di...
+Una mobilità senza auto ma sballandosi su mezzi alternativi tra quale treno e bicicletta.
+Voi avete ancora tempo per gli altri task oppure procediamo?
+Sì, io ho tempo.
+Anch'io ho tempo.
+Perfetto.
+Allora ti invierò in un chat un altro link da aprire e condividere.
+Stessa modalità, ti daremo delle task.
+Mentre lavori su quelle task, pensi e ragioni ad alta voce su quello che ti è stato chiesto di fare.
+Perfetto.
+Imponiamo che è passato un mesetto di tempo e oltre a Instagram hai analizzato anche TikTok e YouTube.
+Dove vedi più tecnologia e nel tuo profilo generale?
+È cresciuta o diminuita?
+Ovviamente per controllare di che riaprire le sezioni prima sui social, che sono vedenti al menu, che ho dato anche prima, che per vedere la tracentabilità di tecnologia posso vedere dai percentuali all'interno o anche in base al colore indicato se è standardizzato o se è standardizzato.
+Potete dedurre anche dal colore delle barrette quale contiene di più.
+Quindi dovrebbero dire che YouTube è quello che contiene di frammenti di tecnologia, infatti è un 46%.
+Quindi devo dire che sugli argomenti in generale, nel feed di Instagram rispetto alla presentazione precedente, mi pare che sia cambiato.
+Sto ricontrollando sempre al 21%, ma a livello generale mi pare che sia aumentato perché comunque con anche gli altri social media la percentuale si è aumentata di tecnologia rispetto agli altri temi, proprio dagli altri social, non da Instagram in sé.
+E se ti venisse chiesto di vedere una vista globale di dove ti capita oggi ovunque?
+Ah, da profilo, in questo caso, da profilo potrebbe essere, posso dire quali sono le varie informazioni al riguardo, quindi posso dire, posso notare che il mio interesse principale tra i vari social media è la tecnologia.
+Ok, questa cosa qua, quanto è stata facile per te?
+Mi vorrebbe dire 6 perché non è stato, sul 5 e mezzo 6 perché non è stato solo intuitivo, sul andare a vedere il profilo perché pensavo fosse qualcosa più riguardante alle informazioni sull'utente
+Che però anche a livello intuitivo, se ci ragiono, potrebbe, potrebbe ovviamente essere conducibile alle informazioni collegate se non è presente un account, quindi alle informazioni sui social media, se non è un'utente intuitivo, è stato solito di andare a vedere dai social singolarmente in base a quello calcolarmi dei percentuali.
+La prossima task che ti chiedo, ma non ultima cosa di questa intervista, ti chiederei di tornare nella schermata a cui sei partito.
+Supponiamo che te adesso ti sei stancato di utilizzare Clear e come maniaco della privacy che sei te perché ti conosco, vuoi cancellare i risultati delle analisi delle app da Clear, quindi elimina i tuoi dati.
+I miei dati dovevano andare dalle impostazioni e fare cancellare i risultati di tutti i social in maniera tale che si svuoti il tutto completato.
+E da 1 a 7 quanto è stato facile?
+7
+Secondo te i tuoi dati, cioè ti fidi del fatto che siano stati cancellati oppure no?
+Sicuramente non sapendo bene come è superata l'applicazione, non ho una fiducia totale sul fatto che i dati siano stati eliminati, perché quanto potrebbero essere stati interamente eliminati dalla mia possibilità di vederlo, ma non dal lato server dell'applicazione.
+Non sapendo se l'applicazione c'era su un server o un locale.
+Ok, puoi pure i cotipi, adesso non è più necessario che condividi lo schermo.
+Adesso ti leggerò un attimo 10 frasi e te devi dirmi quanto sei d'accordo dandomi il numero da 1 a 5.
+Non devi pensarci troppo, è proprio una cosa molto veloce.
+Quindi, partiamo.
+Penso che mi piacerebbe utilizzare questo sistema frequentemente.
+3
+Ho trovato il sistema inutilmente complesso.
+1
+Ho pensato che il sistema sia facile da usare.
+4
+Penso che avrei bisogno del supporto di una persona tecnica per poter utilizzare questo sistema.
+1
+Ho trovato le varie funzioni di questo sistema ben integrate.
+Ho pensato ci fossero troppe incoerenze nel sistema.
+1
+Immagino che la maggior parte delle persone imparerebbe a usare questo sistema molto rapidamente.
+5
+Ho trovato il sistema molto pesante da usare.
+1
+Mi sono sentito sicuro nell'usare il sistema.
+4
+Ho avuto bisogno di imparare molte cose prima di poter iniziare a usare questo sistema.
+1
+Perfetto.
+Come ultima cosa ti farò delle domande aperte e te dovrai rispondere molto tranquillamente.
+Per prima cosa ti chiede che cos'è Clear?
+Te cosa gli risponderesti?
+Un'applicazione che dà consigli su come sia possibile modificare il proprio feed
+e dai dati che occidentemente il feed può dare anche alternative sui risultati del feed.
+Come per esempio hai visto nella sezione Explorer che dà possibilità di viaggi.
+Quindi dovrebbe dire un'applicazione che in base al proprio feed e social che viene passato permette di modificare il proprio feed e ottenere più informazioni riguardo.
+Qual è stato secondo te durante questo momento di test del prototipo qual è stata la parte più facile e quella che ti ha fatto perdere più tempo?
+La parte più facile è stata quella di visualizzare i dati dei statistiche riguardo al feed dell'utenza.
+Come un utente penso che dovrebbe perdere più tempo, non avendo sperimentato come questo prototipo dei lupus sarebbe la parte di caricamento e di analisi del feed
+perché bisogna salvare dei posti, registrare della schermata e poi farlo analizzare.
+C'è qualcosa che ti aspettavi di trovare dentro l'applicazione che non c'era effettivamente?
+No.
+Delle percentuali che hai visto, ti fideresti e in caso se c'è qualcosa che non te le rende così tanto affidabili, cosa te le farebbe credere di più?
+Mi fiderei abbastanza di quelle percentuali in quanto comunque comunica anche quanti post per argomenti sono stati salvati.
+Quindi mi fiderei abbastanza di quelle percentuali, non so cosa sarebbe essere fatta per renderle più credibili.
+Che comunque dà già abbastanza dati per rendere più credibili.
+E per l'appunto, te come dicevi prima, per avere l'analisi bisogna salvare 100 post, registrare, caricare.
+Te la faresti questa cosa effettivamente?
+Non la farei perché, però come utilizzo io la funzione di salvataggio dei post, ovvero non la funzione che utilizzo per modificare il feed,
+ma la utilizzo per segnarmi i post che mi interessano e che non sempre hanno a che fare con come ho sfruttato il mio feed dei social media.
+Capito.
+E se potessi cambiare una sola cosa di tutto questo, quale sarebbe?
+La parte del salvataggio dei 100 post che penso potrebbe essere più utilizzabile con Instagram,
+non so, con funzioni con le social media.
+La parte di esportazione dei dati che ha salvato Instagram, che permette di avere diretto accesso a come ha soltato un feed,
+anche perché i post salvati non sempre sono correlati direttamente a come è soltato in quel momento il feed di una persona,
+almeno che una persona per l'analisi salvi tutti i 100 post che gli appaiono direttamente.
+Va bene.
+Allora abbiamo finito.
+Ti ringrazio per tutta l'intervista, per l'impegno che ci hai messo, ci sei stato veramente di aiuto.
+Sì, grazie mille.
+Grazie a tutti.

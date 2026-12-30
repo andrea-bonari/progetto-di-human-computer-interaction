@@ -1,0 +1,345 @@
+Dei social che usi, quanti anni hai, cosa fai, se ti ho lavori, quali social usi, insomma, la tua presenzione.
+Ripeti.
+Abbiamo dei problemi tecnici, vabbè, allora, prima di cominciare raccontami un po' di te e dei social che usi.
+Devo dire pure quanti anni ho.
+Sì.
+Allora, ok, ho 20 anni, studio, vado all'università, studio medicina, sono al secondo anno e...
+Allora, sì, lavoro, che social uso di più?
+Allora, Whatsapp, Instagram, TikTok, Whatsapp, Instagram, TikTok, Pinterest, Netflix, questi.
+Ok.
+Babulap per studiare.
+Quanto tempo ci passi in una giornata normale?
+Tanto, tanto, penso ore e ore, soprattutto, vabbè, su Whatsapp e su TikTok, tantissimo.
+Ok.
+E se pensi all'ultima volta che hai aperto il tuo feed, che cosa c'era?
+Tipo su TikTok.
+Allora, mo' in realtà tipo tutti i blog delle giornate, oppure, vabbè, video sul mondo del make-up, viaggi, musica, sport, moda.
+Ok, e da 1 a 7, tutto, cioè, quanto ti sembra ripetitivo?
+5, 6.
+Un esempio di quello che, cioè, quasi ti scoccia vedere se... o rispecchia molto il tuo feed?
+No, allora, rispecchia il mio feed, infatti, io penso che in base a ciò a cui metto like, poi mi escano quei determinati video, ma mi escono, tipo, tantissimi video, book bang, quelli del cibo, oppure, vabbè, ma che siamo nel periodo di Natale, dei regalo, tipo, tantissimi.
+Infatti, mi scoccia, mi escono un sacco di pubblicità, mi escono un sacco di video, le nete, tipo, per le vacanze di Natale, oppure, io siccome sto a Roma, mi escono, da quando sto a Roma, un sacco di video, tipo, dove andare a Roma, la sera, cosa fare a Roma, e...
+Allora, ti ho mandato un link in chat, aprilo sul telefono e condividi lo schermo.
+Deve entra in chiamata?
+Sì.
+Perché sto andando.
+Eh, aspetta, però qua non mi prende, quindi mi collego al mio.
+Vediamo.
+Ah, ok.
+Allora, condividi lo schermo.
+Audio no?
+No.
+Ah, perfetto.
+Apri il primo link che ti ho mandato.
+Ok.
+Allora, ti leggerò delle situazioni una alla volta, fai quello che ti viene naturale, intanto dimmi cosa pensi, cosa guardi, cosa ti aspetti, cosa non capisci.
+Quando pensi di aver finito, dimmi, ho finito, e se mi fai una domanda ti rispondo solo alla fine, perché è un lavoro che stiamo testando quanto è semplice per un utente utilizzare l'applicazione, quindi vorremmo che ci arrivi da sola.
+Se hai bisogno di una mano, ti diamo un suggerimento.
+Allora, guarda questa cremata senza toccare niente, secondo te a cosa serve quest'app?
+Penso racchiudere tutti i miei interessi in un'unica app, tutte le cose che mi piacciono di più di tutte le applicazioni in un'unica app.
+Cioè, tipo racchiude tutto il mio feed in un'unica app.
+Che tu, allora aspetta un attimo, sto parlando un attimo.
+Riccardo, ma io poi, cioè, gli devo domandare, le devo domandare roba di...
+Cioè, aspetto solo che lei risponde e vado avanti, oppure chiedo maggiori informazioni?
+Allora, rispetto a come abbiamo fatto, cioè, come ho fatto personalmente ieri, davo all'inizio un po' di contesto, però tu mi hai detto che gli hai già spiegato, tendenzialmente sa come funziona l'applicativo, no?
+Sì, poi non le ho detto tanto, perché, cioè, lei è stata una delle intervistate anche l'altra volta.
+Ah, ok, ok.
+Sì, poi è venuta a Milano, cioè, è stata anche con noi un giorno quando stavamo in lavoro, ma non ho detto tutti quanti i passaggi fino adesso, perché dovendola intervistare adesso, giustamente, avevo letto questa domanda, mi aspettavo comunque che lei rispondisse quello che pensava che dopo il primo impatto potesse parlare.
+Sì, sì, sì. Quindi non abbiamo ancora iniziato giusto la prima task?
+No.
+No, è la domanda questa del pre, giusto?
+Sì, sì.
+Sì, dice un attimino cosa pensava. Aspetta che, poi alla fine tu ora sei in che sezione? Mi riesci a dire per caso l'indice?
+La fase 3 istruzioni e think aloud.
+Ok, ok, ok. No, boh, sì, qua non... ieri non l'abbiamo fatta, cioè, ho seguito questa scaletta qua, siamo passati direttamente a fare il task da 1 a 3, poi lui aveva anche il tempo e abbiamo fatto anche i due aggiuntivi, abbiamo fatto questo qua.
+Vabbè, allora, per spiegartelo, sì, raccogli il tuo feed, però più che raccogliertelo, che tu hai tutto su un'unica obbligazione, è renderti consapevole di quanto in percentuale degli argomenti del tuo feed ti escono.
+E tu puoi modificare, appunto, se...
+In base alle mie preferenze.
+Sì, esatto, puoi decidere se ti esce un qualcosa in meno, se vuoi che ti assaggi più, queste cose ci.
+Ovviamente, premessa, adesso è un prototipo, non funziona, cioè non è collegato, sono solamente delle situazioni ipotetiche, non è collegato a nessuna applicazione da cui poi dovrebbe prendere, insomma, i social e tutto.
+Allora, la situazione ipotetica è questa, passi molto tempo su Instagram e ti chiedi che idea si sia fatto di te, immagina di aver già salvato 100 post nel tuo feed in una raccolta.
+Scopri quale tema riempie di più il tuo feed e nella tecnologia di cosa si parla di più.
+Su Instagram, devo fare qualcosa qui.
+Sì, esatto, come ti muoveresti per controllare...
+Nuova analisi.
+Allora, prima in realtà andrei a leggere come calcoliamo il tuo profilo, per capire come funziona.
+Quindi, cosa analizziamo? I primi 100 post del tuo feed che hai salvato.
+Come nasce? Raggruppiamo i contenuti per temi.
+Cosa non vediamo? Non accediamo al tuo account, ok?
+O controlli tu, fai una nuova analisi per aggiornarlo, o tipo basai periodi, cioè posso farlo anche più volte nel senso?
+Sì.
+Ok, il profilo cambia di conseguenza, ok?
+E poi entri su Nuovo analisi. Oddio, andare su Nuovo analisi.
+Esplora qua che è?
+Nessuna categoria di esplorare, profilo.
+Vabbè, andare su Nuovo analisi.
+Ok, quindi apri più popolari Instagram.
+Hai già il video dello schermo?
+No, devo farlo.
+Salva 100 posti e una raccolta.
+Registra lo schermo mentre la scorri.
+Torna qui e carica il video.
+Quindi devo farlo.
+Devo salvare posti, mo?
+No, no.
+Vabbè.
+Ok.
+No, perché c'era una discrepanza che abbiamo notato anche ieri tra la domanda che è stata posta in questo caso.
+Perché la dinamica qua della registrazione dello schermo è una cosa che ho visto ora.
+È una cosa che avranno fatto probabilmente sull'ultimo Andrea, l'altro ragazzo.
+Quindi ieri mi sono trovato un attimo in difficoltà.
+Ecco, immagina poi la scena ipotetica che tu l'abbia già fatto.
+Cioè ti do quest'unica cosa.
+Cioè non devi far nulla.
+Non devi né registrare né condividere.
+Tu immagina che tutte le istruzioni siano già state svolte e quindi prosegui con il normale utilizzo dell'applicativo per come ti viene naturale farlo.
+Quindi tu nella pagina di, cioè sei qui adesso, però considera che dove ti diceva di salvare queste cose già è stato fatto.
+Ok.
+Quindi come ti muoveri?
+Cioè se già è stato fatto, vabbè, quindi questo qua glielo passo io avanti.
+Ehi ma dovrebbe riuscire a farlo lei.
+Cioè alla fine aspettiamo, sentiamo i suoi ragionamenti e basta.
+E farei apri Instagram.
+Ah ok.
+Quindi qua mi esce qualcosa.
+Farei questo.
+Mi interrompo.
+Lo carico.
+Addio l'analisi.
+Ok.
+Quindi qua mi esce che la maggior parte è viaggi.
+Puoi benessere, tecnologia e altri temi.
+Tipo io non voglio tecnologia.
+Quindi andrei su personalizzare il feed.
+La tecnologia non la voglio.
+La tecnologia è desiderata.
+Voglio poca frequenza.
+Io non so se fermare.
+Dico solo una cosa.
+Sì sì, si è andata fuori.
+Prova a rileggere il task.
+Prova a rileggere il task.
+Cioè arriva a un certo punto, alla fine della domanda, a un certo punto tu arrivi lì e dovresti dire finito.
+Ok.
+Riesco a rispondere alla domanda.
+Ti ripeto un attimo una cosa.
+Passi molto tempo su Instagram e ti chiedi che idea si sia fatta di te.
+Immagina di aver già salvato 100 post del tuo feed di una raccolta.
+Scopri quale tema riempi di più il tuo feed.
+E nella tecnologia di cosa si parla di più?
+Nella tecnologia.
+Allora, sono due domande.
+Scopri quale tema riempi di più il tuo feed.
+Eh, tu quindi viaggi.
+Nella tecnologia di cosa si parla di più?
+Se io ti chiedo questo, tu cosa fai?
+Vado sopra la tecnologia, qua sulla freccetta laterale.
+Ci sono sette post su schede video.
+Sei post su software.
+Cinque post su intelligenza artificiale e tre post sullo smartphone.
+Ok.
+Quindi questi sono gli argomenti tecnologici.
+Questo, eh no?
+È finito?
+Finito.
+Ok.
+Task 2.
+Allora, nel tuo feed ci sono troppo viaggi.
+Aspetta, perdonami.
+Prima di andare avanti ti dico, ora non te lo dico ogni volta, però mi segno che ci ha messo all'incirca 3 minuti e 40 secondi per fare tutta questa sezione qua.
+Chiedo anche a te un feedback su questo voto, almeno così mi calibro per i prossimi.
+Ora, c'era magari un po' di distrazione, perché magari la prima task su quella che era la richiesta, sulla dinamica del dire ok, finito, vado esattamente a fare ciò che mi è stato chiesto.
+Comunque, io addirittura darei un 2, nel senso che non siamo dovuti intervenire, cioè questa volta siamo dovuti intervenire un attimo, però non è che le abbiamo proprio, cioè non è che era in difficoltà in un bicolo cieco, semplicemente c'era un po' di, non so magari.
+Ma secondo me anche perché, per come era posta la domanda, c'è il fatto che doveva…
+No, pensavo di dover mettere io 100 post, perché…
+Sì, esatto.
+Invece no, poi andando avanti a vista te l'ha fatto da solo.
+Va bene, va bene, allora in questa cosa diamo a 2, segna tempo.
+Che altro sul fatto che era già andato avanti, che non aveva finito tempo.
+Sì, sì, sì, esatto, esatto. Va bene.
+Ok, allora, il prossimo compito è modificare il profilo.
+Quindi, nel tuo feed ci sono troppi viaggi, ne vorresti meno e vorresti più tecnologia, soprattutto intelligenza artificiale.
+Ok.
+Fatti dire dall'app come fare.
+Quindi, ci sono troppi viaggi e io voglio più tecnologia e intelligenza artificiale, quindi personalizzo il feed.
+Quali categorie voglio personalizzare?
+La tecnologia e i viaggi.
+Continuo.
+Questa è per la tecnologia, voglio più tecnologia, quindi magari metterei un 50% di tecnologia.
+Tag della categoria, ah, intelligenza artificiale, priorità all'intelligenza artificiale, solo novità e prospettive diverse, formati e contenuti,
+boh approfondimenti se voglio più intelligenza artificiale, dai spazio anche a, da non un'ora se voglio più tecnologia,
+e invece per viaggi ne voglio di meno, quindi metto un 10%, però va bui, includo magari destinazioni, soggiorni, novità, però voglio video brevi, perché non mi interessa, non un'ora.
+Genero consigli.
+Metto anche viaggi, ok, e torno alla home.
+Finito.
+Ok.
+Ah, prima non abbiamo fatto delle domande che dovevamo fare.
+Allora, vabbè, riprendiamo un attimo il task di prima.
+Da 1 a 7 quanto è stato facile e perché questo voto?
+No, 6, cioè a parte all'inizio che non capivo, cioè il resto è facile da capire, come vuoi modificare le cose, personalizza, gestisci, cioè non è semplice.
+Ok, vabbè, le altre domande abbiamo risposto nel frattempo, quindi, ok.
+Invece per quanto riguarda questo qua, da 1 a 7 quanto è stato facile e perché questo voto?
+Per quanto riguarda cosa?
+La personalizzazione del feeder, secondo...
+Ah, molto facile, ancora più facile, quindi 7.3.
+Cosa ti aspetti di vedere adesso se apri Instagram?
+Più, più intelligenza, cioè più post sull'intelligenza artificiale, meno sui viaggi e, ad esempio, video corti su un viaggio, video invece più approfonditi e molti più video sull'intelligenza artificiale, sulla tecnologia.
+Però, questo non toglie che mi va, capito, a eliminare anche le altre scelte, la visci, tipo, io ho preferito l'intelligenza artificiale, però penso, resti anche il benessere, la sezione sul benessere, queste cose qua.
+Cioè, qualcosa che volevi cambiare e non hai trovato?
+No, adesso, vuoi fare il feedback già adesso, Riccardo, o passo avanti?
+In che senso feedback, perdonami?
+In senso gli chiedi che cosa gli sarebbe piaciuto trovare, io gli ho chiesto anche quello, aspetta, ora fammi leggere qua, pa pa pa pa pa, task 2, sì.
+Intanto direi anche, cioè, come prima, che hai già dato il voto, o era, cioè, vado avanti.
+Ah, voi, no, io me lo sto segnando, qua è andata, è andata, non abbiamo proprio parlato, l'ho messo due, il tempo era un minuto, non ho fatto errori, zero aiuti.
+Certo, no, volevo sapere se volevi, cioè, aggiornare man mano.
+No, va bene, va bene, allora ve lo dico, ve lo dico ogni volta.
+Quindi, ora abbiamo fatto le domande che andavano fatte post primo task, ora se rifacciamo la seconda mi segno giusto il voto del secondo task.
+No, cioè, la domanda del post task del primo, l'ho fatta solamente la prima perché mentre stava cercando, tipo, di oggi 38% cosa vuol dire secondo te?
+Sì, sì, l'ha detto, sì, sì, sì, sì.
+L'ho risposto, quindi ho fatto solamente la prima domanda e ho fatto poi le domande del task 2.
+Ok, quindi la difficoltà di questo, magari mi è sfuggita, prima ho detto 6, sì, sì, sì.
+Il secondo set, il secondo set.
+Ok, ok, perfetto, grazie.
+Allora, poi, il terzo compito è scoprire nuovi interessi, quindi, i viaggi ti piacciono, ma vedi sempre le stesse mete, trova nell'app qualcosa di nuovo che ti incuriosisce, vicino a questo interesse e spiegami perché te lo propone.
+Ok, va bene, tornare quindi su Instagram, stiamo sempre parlando di Instagram, quindi, oppure potrei scegliere anche TikTok.
+Non lo so, magari mi escono più video di viaggi su TikTok.
+Allora, qual è la domanda?
+I viaggi mi piacciono, ma vedo sempre le stesse mete.
+Trova nell'applausi.
+Qualcosa di nuovo, vicino a quello, a questo interesse e spiegami perché te lo propone.
+Quindi, magari aggiungerei qualcosa in più di viaggi, cioè personalizzo il feed, viaggi, continua.
+Poi ci aggiungerei tipo un 70%, includo destinazioni e soggiorni, novità e prospettive diverse, tutorial e approfondimenti anche.
+Dare spazio anche a cultura, cultura, o no, natura.
+In genero consigli, concludo e torno alla home.
+E poi, quindi, se torno qua, vado su Instagram, poi esploro.
+Esplora viaggi, tei.
+E quindi qui andrei a vedere tutti i viaggi che mi interessano.
+Che devo fare?
+Qua accetta perché...
+Ah, sì, sì, sì.
+E vabbè, quindi farei così.
+Ok.
+Voglio provare anche tipo qua.
+Dal mio profilo esplora viaggi.
+Quindi anche se vado qua, viaggi, vado su profilo, sai così, andrei a vedere i viaggi.
+Cultura, sì, finito.
+Ok, da 1 a 7 quanto è stato facile perché questo voto?
+Sì, perché all'inizio non avevo capito che dovevo andare su esplora.
+No, 5.
+Perché all'inizio non avevo capito che dovevo andare su esplora.
+Cioè, pensavo che tornando sull'app e rischiacciando su viaggi mi uscisse la percentuale cosa che avevo scritto con i consigli nuovi.
+Però vabbè, mandando poi su esplora e su viaggi sono semplici.
+Ok, perché hai scelto proprio questo?
+E vabbè, risposta, scusa.
+Se tu stai facendo, ti sarebbe mai capitato?
+No, no.
+E il motivo che ti dà l'app ti convince?
+Il motivo che mi dà l'app?
+Che domande sono?
+Il motivo che mi dà l'app?
+Eh, non sono ben posta, diciamo.
+Infatti c'è anche il motivo.
+Sì, mi convince.
+Io penso che, cioè, abbia fatto bene i passaggi, perché effettivamente...
+Allora, io ho visto ieri il mio amico ed è andato diretto su esplora, diretto qua, selezionato, viaggi.
+Poi lui in verità mi ha spiegato, perché poi ha notato prima, ha visto che effettivamente tipo dei viaggi,
+mancavano quelle robe che poi qua ti vengono suggerite.
+Lui è andato proprio diretto come un treno.
+Lei comunque è arrivata fino alla fine senza un nostro intervento, quindi io le darei due, ci ha messo all'incirca un minuto e mezzo.
+La cosa, però, è che all'inizio si è un po' persa, perché ha cliccato sulla U, ma ha provato a modificare il suo feed.
+Non era esattamente la strada corretta, però quella che hai trovato alla fine, aprendo il sito e leggendo le informazioni delle nuove cose, allora lì si è arrivato.
+Ok, adesso, se ritorni su WhatsApp, nel messaggio che ti avevo mandato, c'era il secondo link.
+Abbiamo il tempo per farlo, no?
+Sì, sì, sì.
+Questo è il secondo?
+No, questo non è il primo.
+Ti dico già che il secondo link ha già ti e tre i cosi...
+Allora, l'altro compito è confrontare i social, quindi è passato un mese e hai analizzato anche TikTok e YouTube.
+Dove vedi più tecnologia e nel tuo profilo generale è cresciuta o diminuita?
+Allora, quindi la tecnologia, qua è 21, qua è 26, qua è 46, quindi maggiormente su YouTube.
+Poi, chi chiede?
+Nel tuo profilo generale è cresciuta o diminuita?
+Rispetto a?
+Prima.
+È passato un mese.
+Eh, ma io come faccio a sapere prima quanta...
+Ah, ok.
+Non mi dà rispetto a quando?
+Cioè, devo ricordarmi quant'era prima.
+Controlla bene.
+Pronto ai social.
+Hai cambiato il tuo feed, quindi è cresciuta?
+Sì.
+Sì?
+No, non lo vedevo, sì.
+Ok, è cresciuta.
+Ok, allora, da 1 a 7 quanto è stato facile?
+E da cosa hai capito che era cresciuta?
+Allora, è stato facile, era facile, sono io stupida, però capisco, era facile da immaginare
+com'è cambiato il tuo feed, confronta con l'analisi di un mese fa.
+Quindi, forse sono io un po' stupida, però altrimenti facile sei, cioè nel senso...
+E ho capito che è cresciuta pure perché qua mi mette più 2, più 1, uguale a prima,
+meno 3, quindi qua è diminuita, cioè mi dà proprio il confronto.
+Ok, poi, il secondo compito è eliminare i propri dati, quindi non vuoi più lasciare
+in quest'app i risultati dei tuoi social, toglili tutti.
+Da 1 a 7 quanto è stato facile?
+Secondo te adesso i più dati ci sono ancora?
+Penso di uno e credo di uno.
+Ok, bene, allora, ora ti leggo 10 frasi, dimmi quanto sei d'accordo da 1 a 5, senza
+commentarci troppo.
+Scusate un secondo, vi do giusto un feedback su una cosa, l'esito alla fine gli ho messo
+due su entrambi perché mi sembra che te non sia intervenuta se non la penultima l'hai detto
+ricontrolla ma come i prof che ti dicono, cioè non hai dato la risulta, dicono leggi
+bene, cioè non è... non abbiamo dato nessun aiuto secondo me, quindi alla fine l'esito
+in tutti e due, quindi lei è arrivata alla fine del task e riuscendo a fare tutto da
+soli in autonomia, diciamo.
+Adesso per quanto riguarda il questionario me lo segno io, perché ce l'ho davanti.
+Ah, ok, vabbè, facciamone entrambi, tanto per completezza lo faccio anche io.
+Mamma mia, allora, allora, dimmi, ora che ti leggo queste 10 frasi, dimmi quanto sei d'accordo
+da 1 a 5, senza pensarci troppo.
+Allora, penso che mi piacerebbe usare questo sistema frequentemente.
+4. Poi, ho trovato il sistema inutilmente complesso.
+1. Ho pensato che il sistema sia facile da usare.
+5. Penso che avrei bisogno del supporto di una persona tecnica per poter utilizzare
+questo sistema.
+4. Ho trovato le varie funzioni di questo sistema ben integrate.
+4. Ho usato un'informazione, una cosa, quindi siamo sicuri che sulla quarta domanda,
+cioè per capire un attimino, te avresti bisogno di un'altra persona che ti spieghi come funziona
+a questa applicazione e riusciresti da sola a comprenderlo.
+No, riuscirei da sola, però magari per alcune cose, cioè chiederei tipo se fossi vicino
+a lei.
+Ok.
+Adesso mi è venuta in mente una cosa, cioè ti faccio la domanda perché giustamente
+potrebbe essere utile. Se invece di una persona all'inizio appena apri l'applicazione ci sta
+una guida, cioè le istruzioni principali, no? Saresti quel tipo di persona che con la selezione
+salta, salteresti o l'app? No, non le leggo, se le leggo si è un'app nuova che non mi
+usano. Ok. Ma ma, giusto per domandare. Poi, ho pensato ci fossero troppe incoerenze
+nel sistema. Uno. Immagino che la maggior parte delle persone imparerebbe a usare questo
+sistema molto rapidamente. Quattro, dai. Ho trovato il sistema molto pesante da usare.
+Uno. Mi sono sentito molto sicuro nell'usare il sistema. Cinque. Ho avuto bisogno di imparare
+molte cose prima di poter iniziare a usare questo sistema. Uno. Ok. Ok, allora adesso.
+Allora, le domande finali sono. Un amico ti chiede cos'è a Clear. Cosa gli rispondi?
+Che è un'app che serve per gestire il mio feed, per permettere quindi agli algoritmi delle
+varie applicazioni di procurmi solo ciò che effettivamente mi interessa in base al periodo
+della mia vita, in base a ciò che più mi interessa in quel periodo. Qual è stata la parte
+più facile e quella che ti ha fatto perdere tempo? Ah, la parte più facile eliminare
+tutto. Quella che mi ha fatto perdere tempo, ma perché sono stupida io, confrontare con
+il mese precedente. Ok. Cioè qualcosa che ti aspettavi di trovare non c'era?
+No. E ti fidi di queste percentuali? Cosa te le farebbe credere di più?
+Che sento? Ma infatti, cioè questa domanda la valgerei perché è un prototipo, cioè non
+l'ha messa lei. C'è un microfono? Ok. Se mi fiderei di queste delle percentuali?
+Sì, esatto. Esatto. Sì, penso di sì. Ha dato la stessa risposta alla fine del mio amico
+ieri. Cioè ha detto che questi qua erano dati moccati, quindi non poteva rispondere,
+però se... Ecco, lui si è messo un pochino a descrivere questo fatto. Visto che lui era
+a conoscenza degli algoritmi che ci stanno dietro, ha detto ha riconosciuto il fatto che
+se probabilmente gli vengono dati nella for you page, allora probabilmente è un qualcosa
+che gli interessa e alla fine si fida. Ok. Per avere l'analisi bisogna salvare 100 post,
+tu lo faresti? Sì. Ok. Se potessi cambiare una sola cosa, quale sarebbe?
+Magari non cambierei, cioè non mi viene in mente niente che cambierei, nel senso al massimo
+te l'ho detto, le spiegazioni iniziali di ogni funzionalità metterei. Cioè tipo farmi capire
+perché devo andare su Esplora, sul profilo. Cioè lo farei autonomamente da sola, però magari
+prima, visto per capire la percentuale, devo andare su Esplora, oppure per vedere i nuovi viaggi,
+io pensavo che rischiacciando sopra mi uscissero le 9 percentuali invece per andare su Esplora,
+però c'è una cosa anche intuitiva. Ok. E niente, abbiamo finito, grazie, ci sei stata utile.
+Grazie a voi. E niente questo, insomma. Mi sembra di non aver mancato niente, no?
+No, no, no, mi sembra, non mi sembra. Alla fine io ora direi di prenderci stop la registrazione,
