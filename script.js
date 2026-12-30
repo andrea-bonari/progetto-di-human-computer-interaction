@@ -4,7 +4,7 @@ const consegne = [
   { titolo: "Task, storyboard e primi prototipi", descrizione: "Value proposition, analisi dei task, storyboard.", file: "C3/presentazione-npcs-c3.pdf" },
   { titolo: "Raffinamento del prototipo", descrizione: 'Prototipo rifinito, flusso e scelte di interazione, <a href="C4/materiale-valutazione-euristica.pdf" target="_blank" rel="noopener">readme</a>.', file: "documentazione.html", etichetta: "Apri la documentazione" },
   { titolo: "Valutazione euristica", descrizione: "Analisi di Ciby, l'app del gruppo Maggical, per individuarne i problemi di usabilità in base alle euristiche di Nielsen.", senzaFile: true },
-  { titolo: "[Titolo consegna 6]", descrizione: "[Descrizione consegna 6]" },
+  { titolo: "Test di usabilità", descrizione: "Test del prototipo con sei utenti, risultati dei task e del questionario SUS, raccomandazioni per migliorare Clear.", file: "C6/presentazione-npcs-c6.pdf" },
   { titolo: "[Titolo consegna finale]", descrizione: "[Descrizione consegna finale]", num: "Consegna finale", finale: true },
 ];
 
