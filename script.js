@@ -5,7 +5,7 @@ const consegne = [
   { titolo: "Raffinamento del prototipo", descrizione: 'Prototipo rifinito, flusso e scelte di interazione, <a href="C4/materiale-valutazione-euristica.pdf" target="_blank" rel="noopener">readme</a>.', file: "documentazione.html", etichetta: "Apri la documentazione" },
   { titolo: "Valutazione euristica", descrizione: "Analisi di Ciby, l'app del gruppo Maggical, per individuarne i problemi di usabilità in base alle euristiche di Nielsen.", senzaFile: true },
   { titolo: "Test di usabilità", descrizione: "Test del prototipo con sei utenti, risultati dei task e del questionario SUS, raccomandazioni per migliorare Clear.", file: "C6/presentazione-npcs-c6.pdf" },
-  { titolo: "[Titolo consegna finale]", descrizione: "[Descrizione consegna finale]", num: "Consegna finale", finale: true },
+  { titolo: "Presentazione finale", descrizione: "Il percorso completo di Clear, dalle prime interviste al prototipo high fidelity provato con gli utenti.", file: "CF/presentazione-npcs-cf.pdf", num: "Consegna finale", finale: true },
 ];
 
 const list = document.getElementById("consegne-list");

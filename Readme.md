@@ -43,6 +43,7 @@ Il prototipo high fidelity è disponibile su Figma:
 | C4 | Raffinamento del prototipo | [Materiale di valutazione euristica](C4/materiale-valutazione-euristica.pdf), [foglio di calcolo](C4/clear-valutazione-euristica.xlsx) |
 | C5 | Valutazione euristica | [Valutazione condivisa di Ciby](C5/valutazione-euristica-condivisa_ciby-npcs.pdf), [valutazione ricevuta](C5/valutazione-euristica-ricevuta.pdf) |
 | C6 | Test di usabilità | [Presentazione](C6/presentazione-npcs-c6.pdf), script, risultati e trascrizioni in `C6/` |
+| CF | Presentazione finale | [Presentazione](CF/presentazione-npcs-cf.pdf) |
 
 ## Struttura del repository
 
@@ -54,7 +55,7 @@ Il prototipo high fidelity è disponibile su Figma:
 ├── script.js             # Elenco consegne e anno nel footer
 ├── favicon.svg           # Icona del sito
 ├── docs/                 # Screenshot e componenti usati dal sito
-├── C1/ … C6/             # Materiali delle consegne
+├── C1/ … C6/, CF/        # Materiali delle consegne
 └── Readme.md
 ```
 

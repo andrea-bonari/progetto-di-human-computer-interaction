@@ -54,8 +54,9 @@ nav .cta:hover { text-decoration: none; }
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   align-items: center;
   gap: clamp(40px, 6vw, 96px);
-  min-height: calc(88vh - 80px);
-  padding: clamp(24px, 4vw, 56px) var(--pad) clamp(40px, 6vw, 72px);
+  /* 91px: altezza dell'header; i 24px in più sotto compensano il suo padding inferiore */
+  min-height: calc(100svh - 91px);
+  padding: clamp(16px, 3vw, 40px) var(--pad) calc(clamp(16px, 3vw, 40px) + 24px);
 }
 .hero-text {
   display: flex;
@@ -109,6 +110,13 @@ nav .cta:hover { text-decoration: none; }
   box-shadow: inset 0 0 0 2px var(--green);
 }
 .cta.secondary:hover { background: var(--green); color: var(--white); }
+.hero .cta { display: inline-flex; align-items: center; gap: 8px; }
+.hero .cta svg { flex: none; }
+.hero-divider { display: none; }
+.hero-richiamo { display: flex; align-items: flex-start; gap: 10px; padding-block: 6px; color: var(--green); font-weight: 600; text-decoration: none; }
+.hero-richiamo svg { flex: none; margin-top: 0.1em; }
+.hero-richiamo span { text-decoration: underline; text-underline-offset: 4px; }
+.hero-richiamo:hover { color: var(--deep); }
 
 .doc-intro { padding: clamp(24px, 4vw, 56px) var(--pad) clamp(48px, 7vw, 88px); }
 .doc-intro h1 {
@@ -406,6 +414,20 @@ blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.45; }
   nav { gap: 16px; }
   nav a { font-size: 0.9rem; }
   .nav-doc { display: none; }
+  .top:has(.hero) nav .cta { display: none; }
+  .hero { gap: 28px; padding-block: 12px 48px; }
+  .hero-text, .hero-bottom { gap: 20px; }
+  .hero-bottom { align-items: stretch; }
+  .hero .cta-row { display: grid; gap: 10px; }
+  .hero-divider { display: flex; align-items: center; gap: 14px; margin-block: -4px; }
+  .hero-divider::before, .hero-divider::after { content: ""; flex: 1; height: 1px; background: var(--green-light); opacity: 0.45; }
+  .hero .cta, .hero .cta:not(.secondary) { display: flex; justify-content: center; gap: 10px; padding-block: 12px; }
+  .hero-richiamo { justify-content: center; align-items: center; padding: 12px 18px; border-radius: 999px; background: var(--green-soft); color: var(--deep); font-size: 0.9rem; font-weight: 700; }
+  .hero-richiamo:hover { background: var(--green-light); }
+  .hero-richiamo svg { width: 20px; height: 20px; margin: 0; }
+  .hero-richiamo span { text-decoration: none; }
+  .solo-largo { display: none; }
+  .hero-mockup img { width: 250px; }
   .consegne, .team { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
   .timeline { --rail: 24px; }
